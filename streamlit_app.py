@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("🎈 My new app")
+st.title("My new app")
 st.title("BMI Calculator")
 weight=st.number_input("enter your weight(kg):",min_value=0.0,format="%.2f")
 height_unit=st.radio("select your height unit:",["cm","m","ft"])
